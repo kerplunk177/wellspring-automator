@@ -1,0 +1,43 @@
+{
+  "id": "pf2e-wellspring-automator",
+  "title": "PF2e Wellspring Mage Automator",
+  "description": "Automates the Wellspring Mage archetype flat checks, temporary spell slots, and highly theatrical surge generation.",
+  "version": "1.0",
+  "authors": [
+    {
+      "name": "Sean Wright"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "packs": [
+    {
+      "name": "wellspring-effects",
+      "label": "Wellspring Automator Effects",
+      "path": "packs/wellspring-effects",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {}
+      }
+    ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/wellspring.css"
+  ]
+  
+}

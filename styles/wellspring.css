@@ -1,0 +1,43 @@
+.wellspring-surge-card {
+    border: 2px solid #8a2be2;
+    border-radius: 5px;
+    background: rgba(20, 10, 30, 0.85);
+    color: #e0e0e0;
+    padding: 8px;
+    box-shadow: 0 0 12px rgba(138, 43, 226, 0.6);
+    overflow: hidden; /* Crucial for clipping GSAP expansion animations */
+}
+
+.wellspring-surge-card .surge-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #8a2be2;
+    margin-bottom: 6px;
+    padding-bottom: 4px;
+    color: #d4af37;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px black;
+}
+
+.wellspring-surge-card .surge-flavor {
+    font-style: italic;
+    margin-bottom: 10px;
+    color: #bfa3d9;
+}
+
+.wellspring-surge-card .surge-mechanics {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.wellspring-surge-card .surge-footer {
+    margin-top: 8px;
+    padding-top: 4px;
+    border-top: 1px solid rgba(138, 43, 226, 0.5);
+    text-align: right;
+    font-size: 0.9em;
+    color: #a0a0a0;
+}
